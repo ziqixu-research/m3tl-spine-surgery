@@ -1,0 +1,95 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "M3TL: Multi-modal multi-task learning for multi-dimensional surgical outcomes"
+authors:
+  - family-names: Xu
+    given-names: Ziqi
+repository-code: "https://github.com/ziqixu-research/m3tl-spine-surgery"
+license: MIT
+version: 0.1.0
+preferred-citation:
+  type: article
+  title: "Predicting Multi-dimensional Surgical Outcomes with Multi-modal Mobile Sensing: A Case Study with Patients Undergoing Lumbar Spine Surgery"
+  authors:
+    - family-names: Xu
+      given-names: Ziqi
+    - family-names: Zhang
+      given-names: Jingwen
+    - family-names: Greenberg
+      given-names: Jacob K.
+    - family-names: Frumkin
+      given-names: Madelyn
+    - family-names: Javeed
+      given-names: Saad
+    - family-names: Zhang
+      given-names: Justin K.
+    - family-names: Benedict
+      given-names: Braeden
+    - family-names: Botterbush
+      given-names: Kathleen
+    - family-names: Rodebaugh
+      given-names: Thomas L.
+    - family-names: Ray
+      given-names: Wilson Z.
+    - family-names: Lu
+      given-names: Chenyang
+  journal: "Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies"
+  volume: 8
+  issue: 2
+  start: 81
+  year: 2024
+  doi: "10.1145/3659628"
+references:
+  - type: software
+    title: "group-lasso"
+    authors:
+      - family-names: Moe
+        given-names: Yngve Mardal
+    repository-code: "https://github.com/yngvem/group-lasso"
+    url: "https://group-lasso.readthedocs.io"
+    license: MIT
+  - type: software
+    title: "multi-task-learning-example"
+    authors:
+      - family-names: Gal
+        given-names: Yarin
+    repository-code: "https://github.com/yaringal/multi-task-learning-example"
+    license: MIT
+  - type: conference-paper
+    title: "Multi-Task Learning Using Uncertainty to Weigh Losses for Scene Geometry and Semantics"
+    authors:
+      - family-names: Kendall
+        given-names: Alex
+      - family-names: Gal
+        given-names: Yarin
+      - family-names: Cipolla
+        given-names: Roberto
+    conference:
+      name: "IEEE Conference on Computer Vision and Pattern Recognition (CVPR)"
+    year: 2018
+  - type: article
+    title: "Auxiliary Tasks in Multi-Task Learning"
+    authors:
+      - family-names: Liebel
+        given-names: Lukas
+      - family-names: Körner
+        given-names: Marco
+    journal: "arXiv preprint arXiv:1805.06334"
+    year: 2018
+  - type: software
+    title: "AutomaticWeightedLoss"
+    authors:
+      - name: "Mikoto10032"
+    repository-code: "https://github.com/Mikoto10032/AutomaticWeightedLoss"
+    license: Apache-2.0
+  - type: article
+    title: "Model Selection and Estimation in Regression with Grouped Variables"
+    authors:
+      - family-names: Yuan
+        given-names: Ming
+      - family-names: Lin
+        given-names: Yi
+    journal: "Journal of the Royal Statistical Society: Series B"
+    volume: 68
+    issue: 1
+    year: 2006
