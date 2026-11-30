@@ -3,6 +3,17 @@
 [![Paper](https://img.shields.io/badge/IMWUT-2024-blue)](https://doi.org/10.1145/3659628)
 [![Tests](https://github.com/ziqixu-research/m3tl-spine-surgery/actions/workflows/tests.yml/badge.svg)](https://github.com/ziqixu-research/m3tl-spine-surgery/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Data: 100% synthetic](https://img.shields.io/badge/data-100%25%20synthetic-orange)](#synthetic-data-only)
+
+<a id="synthetic-data-only"></a>
+
+> [!IMPORTANT]
+> **All data in this repository are synthetic. No patient data are included.**
+> Every data set used by the code, tests and notebooks is generated at run time by `make_synthetic_cohort()` in
+> [`m3tl.synthetic`](src/m3tl/synthetic.py); synthetic patient IDs start with `SYN`.
+> The generator's settings come from aggregate statistics reported in the published paper (e.g. cohort size,
+> outcome prevalence) or were chosen for illustration; no patient-level records from the study cohort were used.
+> Results computed on these data illustrate the method and **do not reproduce the paper's findings**.
 
 Reference implementation of
 
